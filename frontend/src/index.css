@@ -1,0 +1,123 @@
+:root {
+  --bg-main: #0a0d14;
+  --bg-surface: #121826;
+  --bg-surface-hover: #1a2235;
+  --bg-surface-active: #232d45;
+  --text-primary: #f8fafc;
+  --text-secondary: #94a3b8;
+  --border-color: #2a344a;
+  
+  --primary-blue: #3b82f6;
+  --primary-blue-hover: #2563eb;
+  
+  --cat-urgent: #ef4444;
+  --cat-high: #f59e0b;
+  --cat-normal: #64748b;
+  --cat-low: #3b82f6;
+  
+  --font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-family);
+  background-color: var(--bg-main);
+  color: var(--text-primary);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  height: 100vh;
+  overflow: hidden;
+}
+
+#root {
+  height: 100%;
+}
+
+/* Custom Scrollbar for modern look */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border-color);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-secondary);
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  outline: none;
+  background: none;
+}
+
+input, textarea {
+  font-family: inherit;
+  outline: none;
+}
+
+.app-layout {
+  display: grid;
+  grid-template-columns: 240px 1fr 350px;
+  grid-template-rows: 64px 1fr;
+  height: 100vh;
+  grid-template-areas:
+    "sidebar topnav topnav"
+    "sidebar emaillist compose";
+}
+
+.app-layout.compose-closed {
+  grid-template-columns: 240px 1fr 0px;
+  grid-template-areas:
+    "sidebar topnav topnav"
+    "sidebar emaillist emaillist";
+}
+
+.sidebar {
+  grid-area: sidebar;
+  background-color: var(--bg-main);
+  border-right: 1px solid var(--border-color);
+  padding: 20px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.topnav {
+  grid-area: topnav;
+  background-color: var(--bg-main);
+  border-bottom: 1px solid var(--border-color);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 24px;
+}
+
+.emaillist-container {
+  grid-area: emaillist;
+  background-color: var(--bg-main);
+  overflow-y: auto;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.compose-panel {
+  grid-area: compose;
+  background-color: var(--bg-main);
+  border-left: 1px solid var(--border-color);
+  padding: 24px;
+  overflow-y: auto;
+}

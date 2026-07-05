@@ -1,0 +1,134 @@
+.email-group {
+  margin-bottom: 24px;
+}
+
+.priority-badge {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.priority-urgent {
+  background-color: #ef4444;
+  color: white;
+}
+
+.priority-high {
+  background-color: #f59e0b;
+  color: white;
+}
+
+.priority-normal {
+  background-color: #3b82f6;
+  color: white;
+}
+
+.email-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  padding: 16px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 8px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.email-card:hover {
+  background-color: var(--bg-surface-hover);
+  border-color: var(--text-secondary);
+}
+
+.email-card.selected {
+  background-color: var(--bg-surface-active);
+  border-color: var(--primary-blue);
+}
+
+.email-icon {
+  color: var(--text-secondary);
+}
+
+.email-content {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.email-main-info {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  flex: 1;
+  min-width: 0;
+}
+
+.email-sender {
+  font-weight: 600;
+  font-size: 15px;
+  color: var(--text-primary);
+  width: 140px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.email-details {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 0;
+}
+
+.email-subject {
+  font-weight: 500;
+  font-size: 14px;
+  color: var(--text-primary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.email-snippet {
+  font-size: 13px;
+  color: var(--text-secondary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.email-tags {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.tag-ai {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  background-color: rgba(139, 92, 246, 0.1);
+  color: #a78bfa;
+  padding: 4px 8px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.tag-drafted {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  background-color: rgba(59, 130, 246, 0.1);
+  color: #60a5fa;
+  padding: 4px 8px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 600;
+}

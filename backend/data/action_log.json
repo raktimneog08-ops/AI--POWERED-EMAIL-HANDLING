@@ -1,0 +1,23 @@
+[
+  {
+    "timestamp": "2026-06-29T18:45:28.860790+00:00",
+    "action_type": "sent",
+    "thread_subject": "URGENT: Critical System Alert – Immediate Action Required",
+    "detail": "Opensource test <opensourcetest829@gmail.com>",
+    "id": "19f14b361fae6291"
+  },
+  {
+    "timestamp": "2026-06-29T18:58:49.238315+00:00",
+    "action_type": "sent",
+    "thread_subject": "URGENT: Critical System Alert – Immediate Action Required",
+    "detail": "Opensource test <opensourcetest829@gmail.com>",
+    "id": "19f14bf965efa8a1"
+  },
+  {
+    "timestamp": "2026-06-29T18:59:13.102041+00:00",
+    "action_type": "booked",
+    "thread_subject": "URGENT: Critical System Alert – Immediate Action Required",
+    "detail": "Emergency response meeting for critical system alert on Valor",
+    "id": "8iarllajcevfkl0n6lbgm1u6e0"
+  }
+]

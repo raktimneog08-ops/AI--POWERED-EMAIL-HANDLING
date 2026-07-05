@@ -1,0 +1,14 @@
+[
+  {
+    "subject": "Re: Q3 Budget Review",
+    "body": "Hi Priya,\n\nI've reviewed the numbers. The marketing bump makes sense if we can tie it to measurable pipeline impact.\n\nFor the 5% cut — let's pause the DataSync integration until we have clarity on the ROI there. That frees up enough room.\n\nCan you run the scenario with that swap and share the revised numbers by EOD Wednesday?\n\nBest,\nRahul"
+  },
+  {
+    "subject": "Re: Launch timeline for Feature X",
+    "body": "Hey Priya,\n\nJuly 17 works for engineering. The extra week gives us buffer for any integration edge cases.\n\nOn the one-pager — can marketing push to next Tuesday? That gives the team space to focus on sprint work this week, and I can block Friday afternoon to review.\n\nLet me know if that timeline works.\n\nBest,\nRahul"
+  },
+  {
+    "subject": "Re: Vendor proposal - DataSync",
+    "body": "Hi Finance Team,\n\n3 weeks is aggressive but feasible if we dedicate 2 engineers to it. We'd need to de-prioritize some non-critical maintenance work for that sprint.\n\nTechnical assessment looks solid — the API docs are thorough and the security review came back clean.\n\nI recommend proceeding. Happy to discuss resource allocation in our next sync.\n\nBest,\nRahul"
+  }
+]
